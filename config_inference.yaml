@@ -1,0 +1,13 @@
+# First path is base and second is corrupted
+model_paths:
+  - "CELEB-BASE/{rank}/pytorch_lora_weights.safetensors"
+  - "CELEB-CORR/{rank}/pytorch_lora_weights.safetensors"
+model_id: "CompVis/stable-diffusion-v1-4"
+csv_path: "/data/Aakash/loratv/celeb_unseen.csv"
+output_folder_name: "sd14_transition_video"
+image_size:
+  height: 512
+  width: 512
+num_inference_steps: 50
+num_images_per_prompt: 1
+guidance_scale: 7.5

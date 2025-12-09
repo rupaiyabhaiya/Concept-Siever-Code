@@ -1,0 +1,23 @@
+model_version: "CompVis/stable-diffusion-v1-4"
+num_samples: 1
+idx_layers: 5
+
+# select version from here
+versions:
+  nsfw:
+    type: json
+    file: prompts-nsfw.json
+    prompts_key: prompts
+    needle_key: needle
+  celeb:
+    type: text
+    file: brad_pitt_prompts.txt
+    needle: "Brad Pitt"
+  art:
+    type: text
+    file: van_gogh_prompts.txt
+    needle: "Van Gogh"
+  object:
+    type: text
+    file: object_prompts.txt
+    needle: "Van Gogh"
